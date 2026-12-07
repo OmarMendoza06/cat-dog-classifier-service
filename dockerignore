@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+.git/
+.gitignore
+*.jpg
+*.jpeg
+*.png
+cats_dogs_full.keras
+index.html
